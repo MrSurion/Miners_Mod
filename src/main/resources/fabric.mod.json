@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "miners",
+	"version": "${version}",
+	"name": "Miners",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Surion"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": ""
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/miners/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+          "net.surion.miners.MinersMod"
+		],
+		"fabric-datagen": [
+          "net.surion.miners.datagen.MinersDataGenerator"
+		],
+        "client" : [
+          "net.surion.miners.client.MinersClientMod"
+        ]
+	},
+	"mixins": [
+		"miners.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}

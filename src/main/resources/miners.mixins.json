@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "net.surion.miners.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"ExampleMixin",
+        "SpellSchoolsMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
